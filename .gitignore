@@ -1,0 +1,5 @@
+# Ignore all data files
+data/*
+
+# Keep the data folder structure
+!data/.gitkeep
